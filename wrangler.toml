@@ -1,0 +1,11 @@
+name = "voice-booking-tools"
+main = "src/worker.js"
+compatibility_date = "2025-09-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "voice-booking"
+database_id = "replace-with-your-d1-id"   # wrangler d1 create voice-booking
+
+# Secret (wrangler secret put TOOLS_TOKEN, or .dev.vars locally):
+#   TOOLS_TOKEN  long random string; your voice platform calls /tools/<TOOLS_TOKEN>/times|book|message
